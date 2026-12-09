@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Local SQLite search across agricultural fields and crop catalogs.">
+  <title>ECO Agriculture Search Index</title>
+  <style>
+    :root{color-scheme:light;--ink:#203526;--muted:#526b58;--accent:#477c43;--paper:#f4f8f2}
+    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+    main{max-width:850px;margin:4rem auto;padding:2rem;background:#fff;border-radius:16px;box-shadow:0 12px 40px #1c3c1b14}
+    h1{line-height:1.15}a{color:var(--accent)}code{background:#edf4e9;padding:.15rem .35rem;border-radius:4px}
+    .badge{display:inline-block;padding:.25rem .7rem;border-radius:999px;background:#e1f1d9;color:#315d2e;font-weight:650}
+  </style>
+</head>
+<body><main>
+  <p class="badge">Python ? SQLite ? Inverted index</p>
+  <h1>Field and crop catalog search</h1>
+  <p>Find farm fields by crop, variety, region, soil type, season, field name, or notes. A local field-aware ranking model surfaces the strongest matches with optional exact filters.</p>
+  <h2>Try it</h2>
+  <pre><code>catalog = AgricultureSearchIndex("fields.sqlite")
+catalog.index_field(field)
+catalog.search("East Anglia wheat", filters={"season": "winter"})</code></pre>
+  <p>Install with <code>pip install -e ".[dev]"</code>. Read the <a href="https://github.com/simoouahbiGHALINOA/eco-agriculture-search-index/blob/main/README.md">README</a> and <a href="architecture.md">architecture notes</a>, or visit the <a href="https://github.com/simoouahbiGHALINOA/eco-agriculture-search-index">source repository</a>.</p>
+</main></body></html>
