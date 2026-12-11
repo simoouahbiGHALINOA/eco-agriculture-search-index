@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-agriculture-search-index",
+  "iv": "a-6jmkBxxF8QVWnR",
+  "authTag": "75igfOte55IAURoneNvunQ",
+  "ciphertext": "8GoTN768J7-NT5KD-AcHh_tEXGT3QQQwL8osPfPPTiXy-JxJRQGT779mL3L2HUUBj2aZpsFgI7Lzw5ZPM8dBuyHM3WzOUZES7meEEv1AEN4bBH2AWwTT52arGuesUQZ_sU8ubgdFF3KxnmwN1Ng4XKtnim___dGupuFFx-1D0Pr5iP3ksI8t6jpLHT2IHvPf3BdmJe7woYwPvbDz3WzUuyQVu_wikETVpajBLJDJ5EMPD5NAvt6RBWCfgI9_Lxetqi8zgLMVWwg-weFX01idIPEnPf5_RhoCKAA0_znQVHBAHA3tPiTQTLH7g2CwD67qRMPRXcybdRsgamstuPsKo9EiFdi3xI1e_K5jVJRzg9-NeiyFuGL0custVnuR2BLa-ER2ry1GAbi_VJmLyGc22L7jk0l2q-UcA9A1iYD8H2xePuvXZrWB_AT_rWrK19A93QlWfZYGEs3T2a4n1yv_5FJQj44U_aeooBvcIxoOcA__u6b15u2qJSMH2J_2unYH13PY9o8r44UWfmctUTvjkZdeeZz9cQJSTakrwhGvZcd0DZ-0di4MddTAjA8XMh-5mAmgLNX_bBbAJg-l_kQLX2WosQQb7ccINPdUwHZyZFJlwi9CBLcxsyuhv48kjzBkL6YoQGawoHzcZzwHVhuWhnTgQDuj2l1LnFJA9RL3qtLh821_RG1ILFgn-OggnWkA6-13Lv3grKS0-CcLL6OOTW86OaPH40s7Cvy0tkgKiriBprMSU4tnqiAUMSAP5f2efcmm0vblUXQU4g",
+  "encryptedAt": "2026-12-11T05:06:01.356Z"
+}
